@@ -1,0 +1,40 @@
+schema_version = "1.0.0"
+
+# ── Identity ──────────────────────────────────────────────────────────────────
+id         = "ifc2bhumi"
+version    = "2.1.3"
+name       = "IFC2BHUMI"
+tagline    = "Convert IFC to 3D Tiles (Cesium) using Pset_HMSRS_Unit (ATR/BPN)"
+maintainer = "IFC2BHUMI <ifc2bhumi@example.com>"
+type       = "add-on"
+
+# ── Compatibility ─────────────────────────────────────────────────────────────
+blender_version_min = "4.2.0"
+
+# ── Discovery ─────────────────────────────────────────────────────────────────
+tags = ["Import-Export", "BIM"]
+
+# ── License ───────────────────────────────────────────────────────────────────
+license = ["SPDX:GPL-3.0-or-later"]
+
+# ── Platform support ──────────────────────────────────────────────────────────
+# Must appear BEFORE any [section] headers — TOML assigns all keys that follow
+# a [section] header into that section until the next header.
+platforms = ["windows-x64", "macos-arm64", "macos-x64", "linux-x64"]
+
+# ── Permissions ───────────────────────────────────────────────────────────────
+# [permissions] is a TOML section table — all top-level keys MUST be declared
+# above this line, otherwise TOML parses them as children of this section.
+[permissions]
+files   = "Read IFC/GLTF/GLB files and write converted 3D Tiles output to user-selected directory"
+network = "Reserved for future remote IFC model fetching (not active in this version)"
+
+# ── Build ─────────────────────────────────────────────────────────────────────
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.pyc",
+  ".git/",
+  ".DS_Store",
+  "*.egg-info/",
+]

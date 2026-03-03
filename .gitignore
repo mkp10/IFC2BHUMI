@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.pyc
+tileset/
+tileset.json
+*.glb
+__MACOSX/
+.DS_Store
